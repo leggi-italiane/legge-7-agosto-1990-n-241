@@ -24,7 +24,7 @@
 - [Art. 16.](art-016.md)
 - [Art. 17.](art-017.md)
 - [Art. 18.](art-018.md)
-- [Art. 19.](art-019.md)
+- [art. 19](art-019.md)
 - [Art. 20.](art-020.md)
 - [Art. 21.](art-021.md)
 - [CAPO V · ACCESSO AI DOCUMENTI AMMINISTRATIVI](altro/chp_V.md)
