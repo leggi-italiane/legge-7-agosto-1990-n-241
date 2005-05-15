@@ -30,7 +30,7 @@
 - [Art. 16. · (Attivita' consultiva)](art-016.md)
 - [Art. 17. · (Valutazioni tecniche)](art-017.md)
 - [Art. 18. · (Autocertificazione)](art-018.md)
-- [Art. 19. · (Denuncia di inizio attivita')](art-019.md)
+- [Art. 19.](art-019.md)
 - [Art. 20. · (Silenzio assenso)](art-020.md)
 - [Art. 21. · (Disposizioni sanzionatorie)](art-021.md)
 - [CAPO IV-BIS · EFFICACIA ED INVALIDITA' DEL PROVVEDIMENTO AMMINISTRATIVO. REVOCA E RECESSO](altro/chp_V.md)
