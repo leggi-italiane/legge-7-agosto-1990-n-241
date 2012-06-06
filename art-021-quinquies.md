@@ -4,4 +4,4 @@
 
 1-bis. Ove la revoca di un atto amministrativo ad efficacia durevole o istantanea incida su rapporti negoziali, l'indennizzo liquidato dall'amministrazione agli interessati e' parametrato al solo danno emergente e tiene conto sia dell'eventuale conoscenza o conoscibilita' da parte dei contraenti della contrarieta' dell'atto amministrativo oggetto di revoca all'interesse pubblico, sia dell'eventuale concorso dei contraenti o di altri soggetti all'erronea valutazione della compatibilita' di tale atto con l'interesse pubblico.
 
-1-ter. Ove la revoca di un atto amministrativo ad efficacia durevole o istantanea incida su rapporti negoziali, l'indennizzo liquidato dall'amministrazione agli interessati e' parametrato al solo danno emergente e tiene conto sia dell'eventuale conoscenza o conoscibilita' da parte dei contraenti della contrarieta' dell'atto amministrativo oggetto di revoca all'interesse pubblico, sia dell'eventuale concorso dei contraenti o di altri soggetti all'erronea valutazione della compatibilita' di tale atto con l'interesse pubblico.
+1-ter. COMMA ABROGATO DAL D.L. 9 FEBBRAIO 2012, N. 5, CONVERTITO CON MODIFICAZIONI DALLA L. 4 APRILE 2012, N. 35.
