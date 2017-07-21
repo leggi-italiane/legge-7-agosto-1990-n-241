@@ -23,7 +23,7 @@
 - [Art. 12. · (Provvedimenti attributivi di vantaggi economici)](art-012.md)
 - [Art. 13. · (Ambito di applicazione delle norme sulla partecipazione)](art-013.md)
 - [CAPO IV · SEMPLIFICAZIONE DELL'AZIONE AMMINISTRATIVA](altro/chp_IV.md)
-- [Art. 14. · (Conferenze di servizi).](art-014.md)
+- [Art. 14. · (Conferenze di servizi)](art-014.md)
 - [Art. 14-bis. · (Conferenza semplificata).](art-014-bis.md)
 - [Art. 14-ter. · (Conferenza simultanea).](art-014-ter.md)
 - [Art. 14-quater. · (Decisione della conferenza di servizi).](art-014-quater.md)
