@@ -31,7 +31,7 @@
 - [Art. 15. · (Accordi fra pubbliche amministrazioni)](art-015.md)
 - [Art. 16. · (Attivita' consultiva)](art-016.md)
 - [Art. 17. · (Valutazioni tecniche)](art-017.md)
-- [art. 17-bis](art-017-bis.md)
+- [Art. 17-bis.](art-017-bis.md)
 - [Art. 18. · (Autocertificazione)](art-018.md)
 - [Art. 18-bis. · (Presentazione di istanze, segnalazioni o comunicazioni).](art-018-bis.md)
 - [Art. 19. · (Segnalazione certificata di inizio attivita' - Scia)](art-019.md)
