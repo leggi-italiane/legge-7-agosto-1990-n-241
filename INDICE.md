@@ -47,6 +47,7 @@
 - [Art. 21-septies. · (Nullita' del provvedimento).](art-021-septies.md)
 - [Art. 21-octies. · (Annullabilita' del provvedimento).](art-021-octies.md)
 - [Art. 21-novies. · (Annullamento d'ufficio).](art-021-novies.md)
+- [Art. 21-decies. · (Riemissione di provvedimenti annullati dal giudice per vizi inerenti ad atti endoprocedimentali).](art-021-decies.md)
 - [CAPO V · ACCESSO AI DOCUMENTI AMMINISTRATIVI](altro/chp_VI.md)
 - [Art. 22. · (Definizioni e principi in materia di accesso).](art-022.md)
 - [Art. 23. · (Ambito di applicazione del diritto di accesso)](art-023.md)
